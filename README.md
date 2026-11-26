@@ -1,1 +1,1 @@
-# Static-Gallery
+# The-Static-Gallery
